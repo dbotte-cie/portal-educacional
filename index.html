@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Educacional - Biologia e Química</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            line-height: 1.6;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .section-divider {
+            background: linear-gradient(90deg, transparent, #e5e7eb, transparent);
+            height: 1px;
+            margin: 2rem 0;
+        }
+         {
+            .no-print { display: none !important; }
+            body { font-size: 12px; }
+            .container { max-width: none !important; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex justify-center items-center mb-4">
+                <i class="fas fa-graduation-cap text-5xl mr-4"></i>
+                <h1 class="text-5xl font-bold">Portal Educacional</h1>
+            </div>
+            <p class="text-xl opacity-90">Biologia e Química para Estudantes</p>
+            <div class="mt-6 flex justify-center space-x-4">
+                <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm">
+                    <i class="fas fa-microscope mr-2"></i>Biologia
+                </span>
+                <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm">
+                    <i class="fas fa-flask mr-2"></i>Química
+                </span>
+                <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm">
+                    <i class="fas fa-user-md mr-2"></i>Anatomia Humana
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50 no-print">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-center space-x-8 py-4">
+                <a href="#animais" class="text-gray-700 hover:text-blue-600 font-medium transition">
+                    <i class="fas fa-paw mr-2"></i>Reino Animal
+                </a>
+                <a href="#quimica" class="text-gray-700 hover:text-green-600 font-medium transition">
+                    <i class="fas fa-atom mr-2"></i>Química
+                </a>
+                <a href="#genetica" class="text-gray-700 hover:text-purple-600 font-medium transition">
+                    <i class="fas fa-dna mr-2"></i>Genética
+                </a>
+                <a href="#humano" class="text-gray-700 hover:text-red-600 font-medium transition">
+                    <i class="fas fa-heartbeat mr-2"></i>Corpo Humano
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mx-auto px-4 py-8">
+        
+        <!-- Introdução -->
+        <section class="mb-12 text-center">
+            <div class="bg-white rounded-xl shadow-lg p-8 mx-auto max-w-4xl">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">
+                    <i class="fas fa-book-open text-blue-500 mr-3"></i>
+                    Bem-vindos ao Nosso Portal de Aprendizagem
+                </h2>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    Explore o fascinante mundo da biologia e química através de materiais educacionais cuidadosamente organizados. 
+                    Cada seção foi desenvolvida para proporcionar uma compreensão profunda dos conceitos fundamentais da vida e da matéria.
+                </p>
+            </div>
+        </section>
+
+        <!-- Reino Animal e Classificação -->
+        <section id="animais" class="mb-16">
+            <div class="text-center mb-8">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">
+                    <i class="fas fa-paw text-blue-500 mr-3"></i>Reino Animal e Classificação
+                </h2>
+                <p class="text-gray-600 text-lg max-w-3xl mx-auto">
+                    Descubra a diversidade incrível do reino animal, desde suas características distintivas até as diferentes classes e filos que compõem nosso planeta.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Classificação Geral -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-blue-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-sitemap text-3xl text-blue-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">O que distingue um animal de outros seres vivos?</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Características fundamentais que definem o reino animal.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=lsnjxkzs" target="_blank" 
+                       class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-green-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-tree text-3xl text-green-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">Classificação dos Seres Vivos</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Sistema taxonômico e organização da biodiversidade.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=dahdxofo" target="_blank" 
+                       class="inline-flex items-center text-green-600 hover:text-green-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+
+                <!-- Invertebrados -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-purple-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-bug text-3xl text-purple-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">Moluscos e Artrópodes</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Estudo detalhado dos principais grupos de invertebrados.</p>
+                    <a href="https://hitkrngf.gensparkspace.com/" target="_blank" 
+                       class="inline-flex items-center text-purple-600 hover:text-purple-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+
+                <!-- Vertebrados -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-cyan-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-fish text-3xl text-cyan-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">🐠 Filo Cordados e Superclasse dos Peixes</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Características dos cordados e diversidade dos peixes.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=zeegtvyq" target="_blank" 
+                       class="inline-flex items-center text-cyan-600 hover:text-cyan-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-teal-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-frog text-3xl text-teal-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">Anfíbios e Répteis</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Adaptações para vida terrestre e aquática.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=ylsaxubk" target="_blank" 
+                       class="inline-flex items-center text-teal-600 hover:text-teal-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-yellow-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-dove text-3xl text-yellow-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">Classe das Aves</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Adaptações para o voo e diversidade das aves.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=yaxodchy" target="_blank" 
+                       class="inline-flex items-center text-yellow-600 hover:text-yellow-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-orange-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-dog text-3xl text-orange-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">Classe dos Mamíferos</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Características e diversidade dos mamíferos.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=izvnzfnk" target="_blank" 
+                       class="inline-flex items-center text-orange-600 hover:text-orange-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Química -->
+        <section id="quimica" class="mb-16">
+            <div class="text-center mb-8">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">
+                    <i class="fas fa-flask text-green-500 mr-3"></i>Química
+                </h2>
+                <p class="text-gray-600 text-lg max-w-3xl mx-auto">
+                    Explore os fundamentos da matéria, desde átomos e moléculas até as reações químicas que governam nosso mundo.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-green-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-graduation-cap text-3xl text-green-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">Química Montessori</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Introdução à química através da metodologia Montessori.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=wxppyaup" target="_blank" 
+                       class="inline-flex items-center text-green-600 hover:text-green-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-red-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-tint text-3xl text-red-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">Ácidos, Bases e Escala de pH</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Compreenda as propriedades ácidas e básicas das substâncias.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=crehsbmp" target="_blank" 
+                       class="inline-flex items-center text-red-600 hover:text-red-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-blue-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-atom text-3xl text-blue-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">Elementos Químicos, Átomos e Moléculas</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Estrutura fundamental da matéria e tabela periódica.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=ftocituf" target="_blank" 
+                       class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-purple-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-link text-3xl text-purple-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">Substâncias Iônicas, Não Iônicas e Ligações Químicas</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Tipos de ligações químicas e suas propriedades.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=jkrvwpep" target="_blank" 
+                       class="inline-flex items-center text-purple-600 hover:text-purple-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-indigo-500">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-cube text-3xl text-indigo-500 mb-3"></i>
+                        <h3 class="text-xl font-semibold text-gray-800">Propriedades da Matéria</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Estados físicos e propriedades químicas da matéria.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=pyyqxjhd" target="_blank" 
+                       class="inline-flex items-center text-indigo-600 hover:text-indigo-800 font-medium">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Genética -->
+        <section id="genetica" class="mb-16">
+            <div class="text-center mb-8">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">
+                    <i class="fas fa-dna text-purple-500 mr-3"></i>Genética
+                </h2>
+                <p class="text-gray-600 text-lg max-w-3xl mx-auto">
+                    Desvende os mistérios da hereditariedade e compreenda como as características são transmitidas entre gerações.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-lg p-8 card-hover border-l-4 border-purple-500">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-code text-4xl text-purple-500 mb-4"></i>
+                        <h3 class="text-2xl font-semibold text-gray-800">Desvendando o Código da Vida</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Explore a estrutura do DNA, RNA e como a informação genética é codificada e expressa nas células.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=qgsxmxhe" target="_blank" 
+                       class="inline-flex items-center text-purple-600 hover:text-purple-800 font-medium text-lg">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-8 card-hover border-l-4 border-pink-500">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-family text-4xl text-pink-500 mb-4"></i>
+                        <h3 class="text-2xl font-semibold text-gray-800">Hereditariedade</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Compreenda as leis de Mendel e os mecanismos pelos quais as características são passadas de pais para filhos.</p>
+                    <a href="https://www.genspark.ai/api/page_private?id=lfxufahs" target="_blank" 
+                       class="inline-flex items-center text-pink-600 hover:text-pink-800 font-medium text-lg">
+                        <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Corpo Humano -->
+        <section id="humano" class="mb-16">
+            <div class="text-center mb-8">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">
+                    <i class="fas fa-user-md text-red-500 mr-3"></i>Anatomia e Fisiologia Humana
+                </h2>
+                <p class="text-gray-600 text-lg max-w-3xl mx-auto">
+                    Descubra como nosso corpo funciona através do estudo detalhado de cada sistema orgânico e suas interações.
+                </p>
+            </div>
+
+            <!-- Sistemas Básicos -->
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-6 text-center">
+                    <i class="fas fa-user text-blue-500 mr-2"></i>Diversidade e Estrutura Humana
+                </h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-blue-500">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-users text-3xl text-blue-500 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Diversidade Humana</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Variações genéticas e características da espécie humana.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=jvjxgeog" target="_blank" 
+                           class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-yellow-600">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-hand-paper text-3xl text-yellow-600 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Sistema Tegumentar</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Pele, pelos, unhas e suas funções de proteção.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=joirfyfa" target="_blank" 
+                           class="inline-flex items-center text-yellow-600 hover:text-yellow-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sistema Cardiovascular -->
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-6 text-center">
+                    <i class="fas fa-heartbeat text-red-500 mr-2"></i>Sistema Cardiovascular
+                </h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-red-500">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-heart text-3xl text-red-500 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">O Coração: Portal da Vida</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Anatomia e fisiologia do órgão central da circulação.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=irbslzxs" target="_blank" 
+                           class="inline-flex items-center text-red-600 hover:text-red-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-red-600">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-tint text-3xl text-red-600 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Vasos Sanguíneos e Composição do Sangue</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Circulação sanguínea e componentes do sangue.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=yfennmup" target="_blank" 
+                           class="inline-flex items-center text-red-600 hover:text-red-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sistemas de Manutenção -->
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-6 text-center">
+                    <i class="fas fa-lungs text-cyan-500 mr-2"></i>Sistemas de Manutenção Vital
+                </h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-cyan-500">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-lungs text-3xl text-cyan-500 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Sistema Respiratório</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Trocas gasosas e respiração celular.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=eviitarr" target="_blank" 
+                           class="inline-flex items-center text-cyan-600 hover:text-cyan-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-green-600">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-utensils text-3xl text-green-600 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Sistema Digestório</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Digestão, absorção e metabolismo dos nutrientes.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=cnhlpuwo" target="_blank" 
+                           class="inline-flex items-center text-green-600 hover:text-green-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-blue-600">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-filter text-3xl text-blue-600 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Sistema Excretor</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Filtração e eliminação de resíduos metabólicos.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=cjzmbhuu" target="_blank" 
+                           class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sistema de Sustentação e Defesa -->
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-6 text-center">
+                    <i class="fas fa-dumbbell text-orange-500 mr-2"></i>Sustentação e Defesa
+                </h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-orange-500">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-dumbbell text-3xl text-orange-500 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Sistema Musculoesquelético</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Ossos, músculos e movimento corporal.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=gethvmrr" target="_blank" 
+                           class="inline-flex items-center text-orange-600 hover:text-orange-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-purple-600">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-shield-alt text-3xl text-purple-600 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Sistema Imunológico: Nossa Defesa Natural</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Mecanismos de defesa contra patógenos.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=lpivhdwp" target="_blank" 
+                           class="inline-flex items-center text-purple-600 hover:text-purple-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-gray-600">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-virus text-3xl text-gray-600 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Relações Parasita-Hospedeiro</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Interações entre organismos e doenças parasitárias.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=jajrdxxb" target="_blank" 
+                           class="inline-flex items-center text-gray-600 hover:text-gray-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sistema Reprodutor e Endócrino -->
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-6 text-center">
+                    <i class="fas fa-venus-mars text-pink-500 mr-2"></i>Reprodução e Regulação Hormonal
+                </h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-pink-500">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-venus-mars text-3xl text-pink-500 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Sistemas Reprodutores Humanos</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Anatomia e fisiologia reprodutiva masculina e feminina.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=cadzkpyl" target="_blank" 
+                           class="inline-flex items-center text-pink-600 hover:text-pink-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-rose-500">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-calendar-alt text-3xl text-rose-500 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Puberdade e Ciclo Menstrual</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Mudanças hormonais e desenvolvimento sexual.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=fsdokwyi" target="_blank" 
+                           class="inline-flex items-center text-rose-600 hover:text-rose-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 card-hover border-l-4 border-indigo-600">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-flask text-3xl text-indigo-600 mb-3"></i>
+                            <h4 class="text-xl font-semibold text-gray-800">Sistema Endócrino</h4>
+                        </div>
+                        <p class="text-gray-600 mb-4">Glândulas e regulação hormonal do organismo.</p>
+                        <a href="https://www.genspark.ai/api/page_private?id=qxifpzlh" target="_blank" 
+                           class="inline-flex items-center text-indigo-600 hover:text-indigo-800 font-medium">
+                            <i class="fas fa-external-link-alt mr-2"></i>Acessar Conteúdo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white py-8 mt-16 rounded-t-xl">
+            <div class="text-center">
+                <div class="flex justify-center items-center mb-4">
+                    <i class="fas fa-graduation-cap text-3xl mr-3"></i>
+                    <h3 class="text-2xl font-bold">Portal Educacional</h3>
+                </div>
+                <p class="text-gray-300 mb-4">
+                    Explore, aprenda e descubra os segredos da vida e da matéria
+                </p>
+                <div class="flex justify-center space-x-6 text-sm">
+                    <span class="flex items-center">
+                        <i class="fas fa-book mr-2"></i>
+                        Biologia
+                    </span>
+                    <span class="flex items-center">
+                        <i class="fas fa-atom mr-2"></i>
+                        Química
+                    </span>
+                    <span class="flex items-center">
+                        <i class="fas fa-microscope mr-2"></i>
+                        Ciências
+                    </span>
+                </div>
+                <div class="mt-6 pt-4 border-t border-gray-700">
+                    <p class="text-gray-400 text-sm">
+                        &copy; 2024 Portal Educacional - Material desenvolvido para fins educacionais
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript para navegação suave -->
+    <script>
+        // Navegação suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animação de entrada dos cards
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Aplicar observador aos cards
+        document.querySelectorAll('.card-hover').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+
+        // Destacar seção ativa na navegação
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-blue-600', 'font-bold');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-blue-600', 'font-bold');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+    <script id="html_badge_script1">
+        window.__genspark_remove_badge_link = "https://www.genspark.ai/api/html_badge/" +
+            "remove_badge?token=To%2FBnjzloZ3UfQdcSaYfDnyReBnbPWJ%2FPp3Me3ZCjtFDvx%2BHxQrmcDAEkSnZIr4B4CSWyGwtBfkhJvzRPYv7atOWbNbeG6iU2L9ZErsev691dOVJfZMPSj%2FXMKd7ryxWSWnhPTx%2Bf%2BR9eyOnp%2B4W7KYKbNcZJpsbSxggPXZuMzrCNM0L%2BhL6dF5rNggcDqsDVHgNpNevons2B88INMS1JvPr1fyI8Au%2BOpmGuE6XKd4Fw7yzgxhg4MKyUbfYB4dweEIK%2BVCWTkFgfyFuZ715IuByRCvsWhJVQh%2BbSW%2FBgpRAdK5bgcLQNN3GLM0SXmhWARwSrxHcT0gVEOP%2BMZ8ggsXpWZwEFpszrudnBpLfwiU8U4UZADT2EBnKP%2BWa98lywKvx5BvRqjpuDKyHcicjk7oPASb92tQmrZg6QxkGgcLcGhU3y3k2blZ8CStMnfPx4qg6gUD0Qhx9GfBavemIcJ2oHQ474XM2Ppd5SxaTOcxKi1dhRNKoM8pQtyo2Wu6iXwiLViOAS4pxBDntjtt6zUMhUYpDH8I4TXQF2PR3msY%3D";
+        window.__genspark_locale = "pt-BR";
+        window.__genspark_token = "To/BnjzloZ3UfQdcSaYfDnyReBnbPWJ/Pp3Me3ZCjtFDvx+HxQrmcDAEkSnZIr4B4CSWyGwtBfkhJvzRPYv7atOWbNbeG6iU2L9ZErsev691dOVJfZMPSj/XMKd7ryxWSWnhPTx+f+R9eyOnp+4W7KYKbNcZJpsbSxggPXZuMzrCNM0L+hL6dF5rNggcDqsDVHgNpNevons2B88INMS1JvPr1fyI8Au+OpmGuE6XKd4Fw7yzgxhg4MKyUbfYB4dweEIK+VCWTkFgfyFuZ715IuByRCvsWhJVQh+bSW/BgpRAdK5bgcLQNN3GLM0SXmhWARwSrxHcT0gVEOP+MZ8ggsXpWZwEFpszrudnBpLfwiU8U4UZADT2EBnKP+Wa98lywKvx5BvRqjpuDKyHcicjk7oPASb92tQmrZg6QxkGgcLcGhU3y3k2blZ8CStMnfPx4qg6gUD0Qhx9GfBavemIcJ2oHQ474XM2Ppd5SxaTOcxKi1dhRNKoM8pQtyo2Wu6iXwiLViOAS4pxBDntjtt6zUMhUYpDH8I4TXQF2PR3msY=";
+    </script>
+    
+    <script id="html_notice_dialog_script" src="https://www.genspark.ai/notice_dialog.js"></script>
+    
